@@ -66,7 +66,7 @@
     <td align="center" width="160"><b>AR Engineer</b></td>
   </tr>
   <tr>
-    <td align="center" width="160">서비스 구조, 백엔드·인프라,<br>AR 품질, 통합·리뷰</td>
+    <td align="center" width="160">발표, 기획, 서비스 구조, 백엔드·인프라,<br>AR 품질, 통합·리뷰</td>
     <td align="center" width="160">기획·여정, 챗봇 Supervisor,<br>성분 상담</td>
     <td align="center" width="160">피부 분석 서비스, 추천 시스템과 MLOps 구축,<br>음성 AR제어 툴 제작, UI/UX</td>
     <td align="center" width="160">DB스키마 설계, 올리브영·식약처·AI-Hub 적재,<br>성분 매칭, 카탈로그</td>
